@@ -9,7 +9,7 @@
     "license": "MIT",
     "dependencies": {
         "fastify": "^5.0.0",
-        "mongodb": "^7.2.0",
+        "mongodb": "^8.0.0",
         "rabbit-lru-cache": "^5.0.0",
         "undici": "^8.2.0"
     }
